@@ -68,4 +68,4 @@ With a keyboard:
 
 It's plain HTML, CSS and JavaScript, with nothing to install. [Open an issue](https://github.com/dejesusbg/notes/issues) if something breaks.
 
-The look comes from [md3](https://github.com/dejesusbg/md3).
+The look comes from [md3](https://github.com/dejesusbg/md3) · [MIT license](LICENSE)
